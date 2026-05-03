@@ -1,0 +1,10 @@
+{
+  "CFA": [
+    { "name": "cent_franc", "value": 100, "area_pixels": 5550 },
+    { "name": "cinquante_franc", "value": 50, "area_pixels": 3700 },
+    { "name": "dix_franc", "value": 10, "area_pixels": 4500 }
+  ],
+  "SAR": [
+    { "name": "wahda_riyal", "value": 1, "area_pixels": 4100 }
+  ]
+}
